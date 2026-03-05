@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulário de cadastro</title>
+  </head>
+  <body>
+    <h1>Formulário</h1>
+
+    <form id="form" name="form">
+      <p>
+        <label for="nome">Nome: </label>
+        <input type="text" name="nome" id="nome" required />
+      </p>
+      <p>
+        <label for="idade">Idade: </label>
+        <input type="number" name="idade" id="idade" required />
+      </p>
+      <p>
+        <label for="email">E-mail: </label>
+        <input type="email" name="email" id="email" required />
+      </p>
+
+      <label for="assunto">Assunto: </label>
+      <select name="assunto" id="assunto">
+        <option value="matematica">Matemática</option>
+        <option value="portugues">Português</option>
+        <option value="biologia">Biologia</option>
+        <option value="ciencias">Ciências</option>
+        <option value="historia">História</option>
+        <option value="geografia">Geografia</option>
+        <option value="artes">Artes</option>
+      </select>
+      <p>
+        <label for="turnos">Turnos Disponíveis: </label>
+        <select name="turnos" id="turnos">
+          <option value="manha">Manhã</option>
+          <option value="tarde">Tarde</option>
+          <option value="noite">Noite</option>
+        </select>
+      </p>
+      <p>
+        <label for="escolaridade">Escolaridade: </label>
+        <select name="escolaridade" id="escolaridade">
+          <option value="superior">Ensino Superior Completo</option>
+          <option value="cursandoMestrado">Cursando Mestrado</option>
+          <option value="mestradoCompleto">Mestrado Completo</option>
+          <option value="cursandoDoutorado">Cursando Doutorado</option>
+          <option value="doutoradoCompleto">Doutorado Completo</option>
+          <option value="ensinoFundamental">Ensino Fundamental</option>
+          <option value="ensinoMedio">Ensino Médio</option>
+        </select>
+      </p>
+      <label for="areatexto">Descrição: </label>
+      <section id="mensagem">
+        <textarea
+          name="areatexto"
+          id="areatexto"
+          cols="30"
+          rows="7"
+          maxlength="200"
+          required
+        ></textarea
+        ><br />
+        <input type="submit" value="enviar" />
+      </section>
+    </form>
+  </body>
+</html>
